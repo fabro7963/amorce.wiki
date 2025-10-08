@@ -4,19 +4,19 @@ Proposition de réunions d’amorce de projet
 lancer des invitations :
 
 **1- Reunion d’initiation**
-a- Presentation individuelle et du projet ( Faire pays – Faire outil ) 
-b- Jeu de rôle
-c- Distribution des fiches / voir quelles fiches pourraient être utilisées suite au jeu de rôle suivant le scénario
-d- Découverte collective des 4 premières fiches “Faire pays” travail en 4 ateliers en groupe par fiche
-e- rapport de chaque groupe avec repérage collectif sur la carte locale: 
-    • focus fiche “composer son Pays”: delimiter un/des territoire(s) cohérent(s)
-    • focus fiche “arpenter” : connaître les resources existantes
-    • focus fiche “se fatiguer ensemble” : connaître les besoins existants
-    • focus fiche “connaître ses alliés”: connaître les compétences alliées sur le territoire
- Mise en commun
-f- Grandir : lancer des invitations pour la prochaine réunion et faire l’agenda
-g- Rappel lecture de toutes les fiches “faire pays” pour la prochaine réunion à minima
-h- Trouver un rapporteur (CR) de cette réu
+* a- Presentation individuelle et du projet ( Faire pays – Faire outil ) 
+* b- Jeu de rôle
+* c- Distribution des fiches / voir quelles fiches pourraient être utilisées suite au jeu de rôle suivant le scénario
+* d- Découverte collective des 4 premières fiches “Faire pays” travail en 4 ateliers en groupe par fiche
+* e- rapport de chaque groupe avec repérage collectif sur la carte locale: 
+*     • focus fiche “composer son Pays”: delimiter un/des territoire(s) cohérent(s)
+*     • focus fiche “arpenter” : connaître les resources existantes
+*     • focus fiche “se fatiguer ensemble” : connaître les besoins existants
+*     • focus fiche “connaître ses alliés”: connaître les compétences alliées sur le territoire
+*  Mise en commun
+* f- Grandir : lancer des invitations pour la prochaine réunion et faire l’agenda
+* g- Rappel lecture de toutes les fiches “faire pays” pour la prochaine réunion à minima
+* h- Trouver un rapporteur (CR) de cette réu
 
 **2- Réunion de consolidation du groupe moteur**
 a-presentation des objectifs de la réunion (travailler sur les fiches “faire pays” et leur pertinance sur le territoire – s’organiser pour développer certains projets en conséquence)
