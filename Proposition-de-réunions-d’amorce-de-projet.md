@@ -1,9 +1,9 @@
 Proposition de réunions d’amorce de projet
 
-0- Prépa : Trouver une salle, un projo, une carte papier du coin, imprimer le guide, visuel numérique ( presentation)
+**0- Prépa :** Trouver une salle, un projo, une carte papier du coin, imprimer le guide, visuel numérique ( presentation)
 
 
-1- Reunion d’initiation
+**1- Reunion d’initiation**
 Invité.es : des proches seulement à qui ont aura envoyé le guide au préalable au moment de l’invitation
 a- Presentation individuelle puis du projet ( Faire pays – Faire outil ) 
 Texte d’introduction : En reprennant  en partie le résumé du collectif Ecologie sociale et Communalisme avec qui nous travaillons  : 
@@ -16,7 +16,7 @@ Ce dispositif nous donnera la force de pré-figurer, d’amorcer une alternative
 - de quoi avons nous besoin
 - qui inclure ? individus  collectifs tiers lieu asso institutions?
 
-b- Jeu de rôle : 
+b- Jeu de rôle :
 introduire l’objectif du jeu puis ses règles
 Faire le bilan
 c- Distribution des fiches / voir quelles fiches pourraient être utilisées suite au jeu de rôle suivant le scénario
@@ -31,9 +31,9 @@ f- Grandir :
 -lancer des invitations pour la prochaine réunion  ( engagement de chacun à inviter au moins 3 personnes supplémentaires et faire présenter brievement ces personnes aux autres du groupe ) 
 - faire l’agenda de la prochaine réunion après suggestion du point 2- reunion de consolidation du groupe moteur ( voir ci dessous) 
 g- Rappel lecture de toutes les fiches “faire pays” pour la prochaine réunion à minima
-h- Trouver un rapporteur (CR) de cette réu
+h- Trouver un rapporteur (CR) de cette réu.
 
-2- Réunion de consolidation du groupe moteur
+**2- Réunion de consolidation du groupe moteur**
 a-presentation des objectifs de la réunion (travailler sur les fiches “faire pays” et leur pertinance sur le territoire – s’organiser pour développer certains projets en conséquence)
 b- Accueil des nouvellaux ( avec lecture du CR de la réu précédente)
 c- Jeu de rôle
@@ -46,7 +46,7 @@ g- Opter pour des stratégies de communication
 h-  Rappel lecture de toutes les fiches “faire pays et faire outils” pour la prochaine réunion 
 i-  Trouver un rapporteur de cette réu
 
-3- Réunion de développement de projets
+**3- Réunion de développement de projets**
 
 a- Presentation des objectifs de la réunion (travailler sur les fiches “faire outils” et leur pertinance sur le territoire – s’organiser pour développer certains projets en conséquence)
 b- Accueil des nouvellaux ( avec lecture du CR )
