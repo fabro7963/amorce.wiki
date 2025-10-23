@@ -19,8 +19,11 @@ Ce dispositif nous donnera la force de pré-figurer, d’amorcer une alternative
 b- Jeu de rôle :
 introduire l’objectif du jeu puis ses règles
 Faire le bilan
+
 c- Distribution des fiches / voir quelles fiches pourraient être utilisées suite au jeu de rôle suivant le scénario
+
 d- Découverte collective des 4 premières fiches “Faire pays” travail en 4 ateliers en groupe par fiche
+
 e- rapport de chaque groupe avec repérage collectif sur la carte locale: 
     • focus fiche “composer son Pays”: delimiter un/des territoire(s) cohérent(s)
     • focus fiche “arpenter” : connaître les resources existantes
@@ -30,19 +33,28 @@ e- rapport de chaque groupe avec repérage collectif sur la carte locale:
 f- Grandir : 
 -lancer des invitations pour la prochaine réunion  ( engagement de chacun à inviter au moins 3 personnes supplémentaires et faire présenter brievement ces personnes aux autres du groupe ) 
 - faire l’agenda de la prochaine réunion après suggestion du point 2- reunion de consolidation du groupe moteur ( voir ci dessous) 
+
 g- Rappel lecture de toutes les fiches “faire pays” pour la prochaine réunion à minima
+
 h- Trouver un rapporteur (CR) de cette réu.
 
 **2- Réunion de consolidation du groupe moteur**
 a-presentation des objectifs de la réunion (travailler sur les fiches “faire pays” et leur pertinance sur le territoire – s’organiser pour développer certains projets en conséquence)
+
 b- Accueil des nouvellaux ( avec lecture du CR de la réu précédente)
+
 c- Jeu de rôle
+
 d- Arpentage ( carte et en ligne? )
+
 e- Déterminer des priorités en fonction du territoire
+
 f- Commencer à avoir des personnes référent.e.s (binômes) sur certaines fiches ( faire pays et faire outils) en fonction des priorités recencées avec l’idée de faire des réus spécifiques
+
 g- Opter pour des stratégies de communication
     • En interne : groupes signal 
     • En externe : objectif grandir en toute sécurité , voir les idées qui emergent pour motiver d’autres personnes sur le territoire ( porte a porte…) 
+
 h-  Rappel lecture de toutes les fiches “faire pays et faire outils” pour la prochaine réunion 
 i-  Trouver un rapporteur de cette réu
 
